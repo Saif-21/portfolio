@@ -33,7 +33,7 @@ export default function Footer() {
                 <Phone className="w-4 h-4" />
               </a>
               <a
-                href="https://github.com"
+                href="https://github.com/Saif-21"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-xl bg-white border border-black/10 text-slate-700 hover:text-black transition-all shadow-xs"
@@ -42,7 +42,7 @@ export default function Footer() {
                 <GithubIcon className="w-4 h-4" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/muhammad-saif-10122a1b9/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-xl bg-white border border-black/10 text-slate-700 hover:text-amber-600 transition-all shadow-xs"
